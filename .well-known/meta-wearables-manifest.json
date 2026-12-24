@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Hexland",
+  "description": "Build a settlement on a hexagonal map.",
+  "appearance": {
+    "theme_color": "#35684C",
+    "icon": {
+      "src": "../display-icon.png",
+      "type": "monochrome"
+    }
+  }
+}
